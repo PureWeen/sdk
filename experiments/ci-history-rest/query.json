@@ -1,0 +1,9 @@
+{
+  "buildIds": [710001, 710002, 710003, 710004],
+  "projection": "case",
+  "allOutcomes": true,
+  "filters": {
+    "pipelineId": 101,
+    "testName": "Example.SdkTests.RoundTrip"
+  }
+}
