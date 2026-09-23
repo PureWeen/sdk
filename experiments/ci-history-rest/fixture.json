@@ -1,0 +1,32 @@
+{
+  "builds": [
+    {"id": 710001, "repository": {"id": "dotnet/sdk"}, "project": {"name": "public"}, "definition": {"id": 101}},
+    {"id": 710002, "repository": {"id": "dotnet/sdk"}, "project": {"name": "public"}, "definition": {"id": 101}},
+    {"id": 710003, "repository": {"id": "dotnet/sdk"}, "project": {"name": "public"}, "definition": {"id": 101}},
+    {"id": 710004, "repository": {"id": "dotnet/sdk"}, "project": {"name": "public"}, "definition": {"id": 101}}
+  ],
+  "rows": [
+    {
+      "BuildId": 710002, "BuildDefinitionId": 101,
+      "TestName": "Example.SdkTests.RoundTrip",
+      "Arguments": "", "ArgumentHash": "synthetic-empty",
+      "QueueName": "synthetic-queue", "TestRunName": "synthetic-run",
+      "WorkItemFriendlyName": "synthetic-friendly", "Outcome": "Failed",
+      "TestRunId": 810002, "TestResultId": 910002,
+      "JobName": "synthetic-job-710002",
+      "WorkItemId": 2, "WorkItemName": "synthetic-physical",
+      "Message": "Invented assertion failure"
+    },
+    {
+      "BuildId": 710003, "BuildDefinitionId": 101,
+      "TestName": "Example.SdkTests.RoundTrip",
+      "Arguments": "", "ArgumentHash": "synthetic-empty",
+      "QueueName": "synthetic-queue", "TestRunName": "synthetic-run",
+      "WorkItemFriendlyName": "synthetic-friendly", "Outcome": "Failed",
+      "TestRunId": 810003, "TestResultId": 910003,
+      "JobName": "synthetic-unverified-job",
+      "WorkItemId": 3, "WorkItemName": "synthetic-physical",
+      "Message": "Invented assertion failure"
+    }
+  ]
+}
