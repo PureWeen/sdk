@@ -40,13 +40,13 @@ or external service are used by the demo or tests.
 The one shared client, contract and fixture service live in
 [PureWeen/aspnetcore#75](https://github.com/PureWeen/aspnetcore/pull/75), at
 immutable commit
-[`73fa66c082718e44624f5e949ac4583096d8525c`](https://github.com/PureWeen/aspnetcore/tree/73fa66c082718e44624f5e949ac4583096d8525c/experiments/ci-history-rest).
+[`e3b4a4e7a6332db0555d46ca88fcec106dc7aeef`](https://github.com/PureWeen/aspnetcore/tree/e3b4a4e7a6332db0555d46ca88fcec106dc7aeef/experiments/ci-history-rest).
 From the SDK checkout root, obtain that public checkout separately before going
 offline:
 
 ```sh
 git clone https://github.com/PureWeen/aspnetcore.git ../shared-aspnetcore
-git -C ../shared-aspnetcore checkout --detach 73fa66c082718e44624f5e949ac4583096d8525c
+git -C ../shared-aspnetcore checkout --detach e3b4a4e7a6332db0555d46ca88fcec106dc7aeef
 ```
 
 From the SDK checkout, set `SHARED_ROOT` to that checkout's
